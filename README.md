@@ -70,7 +70,7 @@ You should get back a polished, branded HTML deck ready for your next pre-sales 
 
 ## Reference: the finished agent
 
-The [`Product_Deck_Builder-Export/`](./Product_Deck_Builder-Export) directory contains a complete export of this agent, including:
+The [`Product_Deck_Builder-Export/`](./Product_Deck_Builder-Export) directory contains a complete export of the finished agent, including:
 
 - `AGENTS.md` — the agent's instructions and behavior spec
 - `config.json` — model and runtime configuration
