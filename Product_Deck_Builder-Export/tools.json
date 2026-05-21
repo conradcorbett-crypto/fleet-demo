@@ -1,0 +1,41 @@
+{
+  "tools": [
+    {
+      "name": "search_docs_by_lang_chain",
+      "mcp_server_url": "https://docs.langchain.com/mcp",
+      "mcp_server_name": "LangChain-Docs",
+      "display_name": "search_docs_by_lang_chain"
+    },
+    {
+      "name": "query_docs_filesystem_docs_by_lang_chain",
+      "mcp_server_url": "https://docs.langchain.com/mcp",
+      "mcp_server_name": "LangChain-Docs",
+      "display_name": "query_docs_filesystem_docs_by_lang_chain"
+    },
+    {
+      "name": "tavily_web_search",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "tavily_web_search"
+    },
+    {
+      "name": "read_url_content",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "read_url_content"
+    },
+    {
+      "name": "extract_images_from_url",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "extract_images_from_url"
+    }
+  ],
+  "interrupt_config": {
+    "https://docs.langchain.com/mcp::search_docs_by_lang_chain::LangChain-Docs": false,
+    "https://docs.langchain.com/mcp::query_docs_filesystem_docs_by_lang_chain::LangChain-Docs": false,
+    "https://tools.langchain.com::tavily_web_search::Fleet": false,
+    "https://tools.langchain.com::read_url_content::Fleet": false,
+    "https://tools.langchain.com::extract_images_from_url::Fleet": false
+  }
+}

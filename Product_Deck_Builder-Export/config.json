@@ -1,0 +1,21 @@
+{
+  "name": "Product Deck Builder",
+  "description": "Builds polished, LangChain-branded product overview and demo presentations for pre-sales conversations across LangGraph, Deep Agents, LangChain, LangSmith, LangSmith Deployments, Fleet, and related products.",
+  "metadata": {
+    "ls_user_id": "df489b6b-6a28-4c51-8144-25b36ff7fd3a",
+    "organization_id": "f5c798a2-2155-4999-ad27-6d466bd26e1c",
+    "tenant_id": "ebbaf2eb-769b-4505-aca2-d11de10372a4"
+  },
+  "config": {
+    "configurable": {
+      "skip_memory_write_protection": false,
+      "tools_url": "https://tools.langchain.com",
+      "triggers_paused": false,
+      "llm_model_config": {
+        "modelId": "fireworks:accounts/fireworks/models/kimi-k2p6"
+      },
+      "backend_type": "default",
+      "visibility_scope": "user"
+    }
+  }
+}
